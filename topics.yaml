@@ -109,8 +109,8 @@
 
 - slug: abs
   topic: ABS
-  status: ready
-  note: "Built 2026-11-10 with the Kokoro voice (ElevenLabs paused); SFX synthesized in scene.py. Full 69 s video on both platforms (17th episode, odd: no YouTube cut). NOT scheduled: Metricool free plan limit reached (Nov 8-11 posts all ERROR account limit; YouTube direct upload not configured). Every run 2026-11-12 through 2026-11-29 (both runs) found the same and built no new episode. Post it first once the limit resets (Dec 1) or is lifted."
+  status: scheduled
+  note: "Built 2026-11-10 with the Kokoro voice (ElevenLabs paused); SFX synthesized in scene.py. Full 69 s video on both platforms (17th episode, odd: no YouTube cut). Held while the Metricool November limit blocked posting; rebuilt 2026-11-30 (ok, 69.2 s, -14.1 LUFS) and scheduled for 2026-12-01 10:00 NY, the first slot after the monthly reset, instead of the 2026-11-30 16:00 slot that would have hit the November limit."
   angle: "\"Slamming the brakes used to be the worst thing you could do.\" Wheel speed sensors, modulator valves pulsing pressure, steering control."
 
 - slug: flatplane-vs-crossplane

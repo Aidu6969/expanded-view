@@ -312,3 +312,22 @@
   status: failed (Metricool "You have reached your Metricool account limit", 2026-11-11; never went live, needs re-posting)
   plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=-7552495719835350199
   voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: abs
+  date: 2026-12-01
+  platform: youtube
+  scheduled: "2026-12-01T10:00"
+  title: "Why your car pumps the brakes for you: how ABS works #cars #brakes #howitworks"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2026-12-01-abs.mp4
+  metricool_id: 448121050
+  uuid: "6879643933972909769"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=6879643933972909769
+  voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: abs
+  date: 2026-12-01
+  platform: tiktok
+  scheduled: "2026-12-01T10:00"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2026-12-01-abs.mp4
+  metricool_id: 448121109
+  uuid: "-2921381001124428874"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=-2921381001124428874
+  voice: kokoro am_michael (ElevenLabs paused by owner)
