@@ -121,8 +121,8 @@
 
 - slug: tpms
   topic: TIRE PRESSURE
-  status: ready
-  note: "Built 2026-11-12 with the Kokoro voice (ElevenLabs paused); SFX synthesized in scene.py. Full 74.5 s video on both platforms (19th episode, odd: no YouTube cut). NOT scheduled: Metricool free-plan post limit still reached for November (every post since Nov 8 failed with 'account limit'). Post once the limit is lifted."
+  status: scheduled
+  note: "Built 2026-11-12 with the Kokoro voice (ElevenLabs paused); SFX synthesized in scene.py. Held during the November Metricool limit; rebuilt 2026-12-01 (ok, 74.5 s, -14.1 LUFS) and scheduled for 2026-12-02 10:00 NY, full video on both platforms (odd episode: no YouTube cut)."
   angle: "\"How your car knows one tire is low.\" Direct TPMS: a battery sensor on the valve stem radios pressure. Indirect TPMS: no sensor at all, ABS wheel-speed sensors notice a soft tire spinning faster (smaller rolling radius). Verify US TREAD Act (2007 models) and the 25% warning threshold."
 
 - slug: anti-lag

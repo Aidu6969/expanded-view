@@ -350,3 +350,22 @@
   uuid: "-5008655024805884288"
   plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=-5008655024805884288
   voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: tpms
+  date: 2026-12-02
+  platform: youtube
+  scheduled: "2026-12-02T10:00"
+  title: "How tire pressure sensors work (some cars don't have any) #cars #tpms #howitworks"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2026-12-02-tpms.mp4
+  metricool_id: 449770624
+  uuid: "9180333780983760850"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=9180333780983760850
+  voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: tpms
+  date: 2026-12-02
+  platform: tiktok
+  scheduled: "2026-12-02T10:00"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2026-12-02-tpms.mp4
+  metricool_id: 449770645
+  uuid: "7131441505867812226"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=7131441505867812226
+  voice: kokoro am_michael (ElevenLabs paused by owner)
