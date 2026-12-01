@@ -115,8 +115,8 @@
 
 - slug: flatplane-vs-crossplane
   topic: FLAT PLANE
-  status: ready
-  note: "Built 2026-11-11 with the Kokoro voice (ElevenLabs paused); engine notes synthesized in scene.py from the firing model. Full 71 s video on both platforms (18th episode, even count: YouTube cut optional). NOT scheduled: Metricool 'account limit' still failing every post (boxer rumble 2026-11-11 10:00 failed too). Post once the limit is lifted."
+  status: scheduled
+  note: "Built 2026-11-11 with the Kokoro voice (ElevenLabs paused); engine notes synthesized in scene.py from the firing model. Held during the November Metricool limit; rebuilt 2026-12-01 (ok, 71.1 s, -14.2 LUFS) and scheduled for 2026-12-01 16:00 NY, full video on both platforms."
   angle: "\"Why a Ferrari V8 screams and an American V8 burbles.\" Cross-plane crank (90-degree throws, uneven firing per bank) vs flat-plane (180, even alternation per bank). Same cylinder count, different sound."
 
 - slug: tpms

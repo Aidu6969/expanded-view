@@ -331,3 +331,22 @@
   uuid: "-2921381001124428874"
   plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=-2921381001124428874
   voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: flatplane-vs-crossplane
+  date: 2026-12-01
+  platform: youtube
+  scheduled: "2026-12-01T16:00"
+  title: "Flat plane vs cross plane V8: why Ferraris scream #v8 #ferrari #corvette"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2026-12-01-flatplane-vs-crossplane.mp4
+  metricool_id: 449076580
+  uuid: "-5932854196479704260"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=-5932854196479704260
+  voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: flatplane-vs-crossplane
+  date: 2026-12-01
+  platform: tiktok
+  scheduled: "2026-12-01T16:00"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2026-12-01-flatplane-vs-crossplane.mp4
+  metricool_id: 449076600
+  uuid: "-5008655024805884288"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=-5008655024805884288
+  voice: kokoro am_michael (ElevenLabs paused by owner)
