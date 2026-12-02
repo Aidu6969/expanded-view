@@ -369,3 +369,22 @@
   uuid: "7131441505867812226"
   plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=7131441505867812226
   voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: anti-lag
+  date: 2026-12-02
+  platform: youtube
+  scheduled: "2026-12-02T16:00"
+  title: "Why rally cars spit fire: how anti-lag works #rally #turbo #cars"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2026-12-02-anti-lag.mp4
+  metricool_id: 450688092
+  uuid: "-343470647976246615"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=-343470647976246615
+  voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: anti-lag
+  date: 2026-12-02
+  platform: tiktok
+  scheduled: "2026-12-02T16:00"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2026-12-02-anti-lag.mp4
+  metricool_id: 450688200
+  uuid: "-4624617954021258107"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=-4624617954021258107
+  voice: kokoro am_michael (ElevenLabs paused by owner)

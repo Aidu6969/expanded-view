@@ -127,8 +127,8 @@
 
 - slug: anti-lag
   topic: ANTI-LAG
-  status: in_progress
-  note: "Built 2026-12-02 with the Kokoro voice (ElevenLabs paused); bangs and turbo whine synthesized in scene.py from the spool model. Full 71 s video on both platforms (21st episode, odd: no YouTube cut). QA ok, 71.1 s, -14.1 LUFS."
+  status: scheduled
+  note: "Built 2026-12-02 with the Kokoro voice (ElevenLabs paused); bangs and turbo whine synthesized in scene.py from the spool model. Full 71 s video on both platforms (21st episode, odd: no YouTube cut). QA ok, 71.1 s, -14.1 LUFS. Scheduled 2026-12-02 16:00 NY on YouTube + TikTok."
   angle: "\"Why rally cars bang and spit fire off throttle.\" Anti-lag: throttle cracked open, ignition retarded, fuel burns in the exhaust manifold to keep the turbo spinning. Verify system variants."
 
 - slug: starter-motor
