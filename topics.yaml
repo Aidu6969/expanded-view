@@ -133,7 +133,8 @@
 
 - slug: starter-motor
   topic: STARTER MOTOR
-  status: in_progress
+  status: scheduled
+  note: "Built 2026-12-02 with the Kokoro voice (ElevenLabs paused); cranking and engine-catch sounds synthesized in scene.py. QA ok, 73.4 s, -14.2 LUFS. 22nd episode (even): YouTube gets the 54 s cut (what+problem+spin dropped), TikTok the full 73 s. Scheduled 2026-12-03 10:00 NY."
   angle: "\"The loudest half-second of your car's day.\" Solenoid throws the pinion into the flywheel, motor cranks, overrunning clutch."
 
 - slug: cvt

@@ -388,3 +388,23 @@
   uuid: "-4624617954021258107"
   plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=-4624617954021258107
   voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: starter-motor
+  date: 2026-12-03
+  platform: youtube
+  scheduled: "2026-12-03T10:00"
+  title: "How a starter motor works (and why the engine can't wreck it) #cars #engine #howitworks"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2026-12-03-starter-motor_yt.mp4
+  metricool_id: 451361183
+  uuid: "3247055847239861519"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=3247055847239861519
+  yt_cut: true
+  voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: starter-motor
+  date: 2026-12-03
+  platform: tiktok
+  scheduled: "2026-12-03T10:00"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2026-12-03-starter-motor.mp4
+  metricool_id: 451361242
+  uuid: "-6435128854143351305"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=-6435128854143351305
+  voice: kokoro am_michael (ElevenLabs paused by owner)
