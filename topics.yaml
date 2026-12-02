@@ -133,7 +133,7 @@
 
 - slug: starter-motor
   topic: STARTER MOTOR
-  status: queued
+  status: in_progress
   angle: "\"The loudest half-second of your car's day.\" Solenoid throws the pinion into the flywheel, motor cranks, overrunning clutch."
 
 - slug: cvt
