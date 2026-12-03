@@ -145,8 +145,8 @@
 
 - slug: ls-swap
   topic: LS SWAP
-  status: in_progress
-  note: "Built 2026-12-03 with the Kokoro voice (ElevenLabs paused); V8 burble, crane chain, valvetrain ticks and limiter rev synthesized in scene.py. QA ok, 63.3 s, -14.2 LUFS. 24th episode (even): YouTube gets the 53 s cut (what+how dropped), TikTok the full 63 s."
+  status: scheduled
+  note: "Built 2026-12-03 with the Kokoro voice (ElevenLabs paused); V8 burble, crane chain, valvetrain ticks and limiter rev synthesized in scene.py. QA ok, 63.3 s, -14.2 LUFS. 24th episode (even): YouTube gets the 53 s cut (what+how dropped), TikTok the full 63 s. Scheduled 2026-12-04 10:00 NY."
   angle: "\"Why everyone swaps an LS into everything.\" Pushrod V8: one cam in the block, compact and light for its size, cheap, huge parts supply. Verify weight/size comparisons."
 
 - slug: audi-five

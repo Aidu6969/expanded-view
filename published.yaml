@@ -427,3 +427,23 @@
   uuid: "5034760108853510766"
   plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=5034760108853510766
   voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: ls-swap
+  date: 2026-12-04
+  platform: youtube
+  scheduled: "2026-12-04T10:00"
+  title: "Why everyone LS swaps everything (how an LS V8 works) #lsswap #v8 #cars"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2026-12-04-ls-swap_yt.mp4
+  metricool_id: 452937245
+  uuid: "-7332146830252815229"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=-7332146830252815229
+  yt_cut: true
+  voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: ls-swap
+  date: 2026-12-04
+  platform: tiktok
+  scheduled: "2026-12-04T10:00"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2026-12-04-ls-swap.mp4
+  metricool_id: 452937298
+  uuid: "6032537611894869510"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=6032537611894869510
+  voice: kokoro am_michael (ElevenLabs paused by owner)
