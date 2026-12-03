@@ -139,7 +139,8 @@
 
 - slug: cvt
   topic: CVT
-  status: queued
+  status: in_progress
+  note: "Built 2026-12-03 with the Kokoro voice (ElevenLabs paused); drone/hydraulic SFX synthesized in scene.py. QA ok, 73.5 s, -14.2 LUFS. 23rd episode (odd): full video on both platforms."
   angle: "\"A transmission with no gears at all.\" Two variable-width pulleys + steel push belt; ratio changes continuously; why it feels like a rubber band."
 
 - slug: ls-swap
