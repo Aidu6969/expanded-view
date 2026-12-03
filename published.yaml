@@ -408,3 +408,22 @@
   uuid: "-6435128854143351305"
   plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=-6435128854143351305
   voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: cvt
+  date: 2026-12-03
+  platform: youtube
+  scheduled: "2026-12-03T16:00"
+  title: "Why CVTs feel like a rubber band (how a CVT works) #cars #cvt #howitworks"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2026-12-03-cvt.mp4
+  metricool_id: 452239030
+  uuid: "5683944076592628829"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=5683944076592628829
+  voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: cvt
+  date: 2026-12-03
+  platform: tiktok
+  scheduled: "2026-12-03T16:00"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2026-12-03-cvt.mp4
+  metricool_id: 452239056
+  uuid: "5034760108853510766"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=5034760108853510766
+  voice: kokoro am_michael (ElevenLabs paused by owner)
