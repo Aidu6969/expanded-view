@@ -447,3 +447,22 @@
   uuid: "6032537611894869510"
   plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=6032537611894869510
   voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: audi-five
+  date: 2026-12-04
+  platform: youtube
+  scheduled: "2026-12-04T16:00"
+  title: "Why the Audi five cylinder sounds like that (1-2-4-5-3) #audi #5cylinder #cars"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2026-12-04-audi-five.mp4
+  metricool_id: 453817826
+  uuid: "4580557527326871407"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=4580557527326871407
+  voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: audi-five
+  date: 2026-12-04
+  platform: tiktok
+  scheduled: "2026-12-04T16:00"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2026-12-04-audi-five.mp4
+  metricool_id: 453817847
+  uuid: "4977265746086283771"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=4977265746086283771
+  voice: kokoro am_michael (ElevenLabs paused by owner)

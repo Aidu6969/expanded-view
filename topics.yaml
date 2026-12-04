@@ -151,8 +151,8 @@
 
 - slug: audi-five
   topic: FIVE CYLINDER
-  status: in_progress
-  note: "Built 2026-12-04 with the Kokoro voice (ElevenLabs paused); engine notes synthesized in scene.py from the 144-degree firing model. QA ok, 68.2 s, -14.2 LUFS. 25th episode (odd): full video on both platforms."
+  status: scheduled
+  note: "Built 2026-12-04 with the Kokoro voice (ElevenLabs paused); engine notes synthesized in scene.py from the 144-degree firing model. QA ok, 68.2 s, -14.2 LUFS. 25th episode (odd): full video on both platforms. Scheduled 2026-12-04 16:00 NY on YouTube + TikTok."
   angle: "\"Why Audi's five-cylinder warbles.\" Odd cylinder count, firing every 144 degrees, 1-2-4-5-3 order: halfway between a four and a six."
 
 - slug: s2000-f20c
