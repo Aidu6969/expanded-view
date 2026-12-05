@@ -466,3 +466,23 @@
   uuid: "4977265746086283771"
   plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=4977265746086283771
   voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: s2000-f20c
+  date: 2026-12-05
+  platform: youtube
+  scheduled: "2026-12-05T16:00"
+  title: "How the S2000 revs to 9,000 (it's not just VTEC) #honda #s2000 #f20c"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2026-12-05-s2000-f20c_yt.mp4
+  metricool_id: 455608426
+  uuid: "-3672721807483188193"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=-3672721807483188193
+  yt_cut: true
+  voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: s2000-f20c
+  date: 2026-12-05
+  platform: tiktok
+  scheduled: "2026-12-05T16:00"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2026-12-05-s2000-f20c.mp4
+  metricool_id: 455608447
+  uuid: "-3708478861020082544"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=-3708478861020082544
+  voice: kokoro am_michael (ElevenLabs paused by owner)

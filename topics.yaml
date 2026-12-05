@@ -157,7 +157,8 @@
 
 - slug: s2000-f20c
   topic: F20C
-  status: in_progress
+  status: scheduled
+  note: "Built 2026-12-05 with the Kokoro voice (ElevenLabs paused); engine notes synthesized in scene.py from a 4-cylinder firing model, valve float simulated. QA ok, 67.1 s, -14.3 LUFS. 26th episode (even): YouTube gets the 53 s cut (square+result dropped), TikTok the full 67 s. Scheduled 2026-12-05 16:00 NY."
   angle: "\"A 2-litre that revved to nine thousand.\" Honda F20C: short stroke, light rotating parts, roller rockers, VTEC; what limits how fast an engine can rev (piston speed, valve float)."
 
 - slug: bugatti-w16
