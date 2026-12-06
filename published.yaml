@@ -505,3 +505,23 @@
   uuid: "1734088282750076066"
   plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=1734088282750076066
   voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: 787b
+  date: 2026-12-06
+  platform: youtube
+  scheduled: "2026-12-06T16:00"
+  title: "Why the Mazda 787B sounds like that (four rotor engine explained) #mazda #787b #rotary"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2026-12-06-787b_yt.mp4
+  metricool_id: 456638074
+  uuid: "-6609750632037924738"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=-6609750632037924738
+  yt_cut: true
+  voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: 787b
+  date: 2026-12-06
+  platform: tiktok
+  scheduled: "2026-12-06T16:00"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2026-12-06-787b.mp4
+  metricool_id: 456638122
+  uuid: "3050472323957213503"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=3050472323957213503
+  voice: kokoro am_michael (ElevenLabs paused by owner)

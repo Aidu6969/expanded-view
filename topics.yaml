@@ -169,7 +169,8 @@
 
 - slug: 787b
   topic: FOUR ROTOR
-  status: in_progress
+  status: scheduled
+  note: "Built 2026-12-06 with the Kokoro voice (ElevenLabs paused); four-rotor note synthesized in scene.py from the firing model, peripheral exhaust port modelled in wankel.py. QA ok, 69.3 s, -14.1 LUFS. 28th episode (even): YouTube gets the 52 s cut (what+intake+result dropped), TikTok the full 69 s. Scheduled 2026-12-06 16:00 NY."
   angle: "\"The loudest car to win Le Mans.\" Mazda 787B R26B four-rotor: why rotaries scream (exhaust ports opened by the rotor, high rpm), variable intake runners. Verify race facts."
 
 - slug: hellcat-whine
