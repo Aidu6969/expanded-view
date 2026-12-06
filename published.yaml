@@ -486,3 +486,22 @@
   uuid: "-3708478861020082544"
   plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=-3708478861020082544
   voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: bugatti-w16
+  date: 2026-12-06
+  platform: youtube
+  scheduled: "2026-12-06T10:00"
+  title: "How the Bugatti W16 actually works (and why it launches on 2 turbos) #bugatti #w16 #cars"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2026-12-06-bugatti-w16.mp4
+  metricool_id: 456212544
+  uuid: "-4557601561458097641"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=-4557601561458097641
+  voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: bugatti-w16
+  date: 2026-12-06
+  platform: tiktok
+  scheduled: "2026-12-06T10:00"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2026-12-06-bugatti-w16.mp4
+  metricool_id: 456212557
+  uuid: "1734088282750076066"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=1734088282750076066
+  voice: kokoro am_michael (ElevenLabs paused by owner)

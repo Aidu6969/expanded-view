@@ -163,8 +163,8 @@
 
 - slug: bugatti-w16
   topic: W16
-  status: in_progress
-  note: "Built 2026-12-06 with the Kokoro voice (ElevenLabs paused); W16 note + turbo whistle synthesized in scene.py from the firing and spool models. QA ok, 73.6 s, -14.1 LUFS. 27th episode (odd): full video on both platforms."
+  status: scheduled
+  note: "Built 2026-12-06 with the Kokoro voice (ElevenLabs paused); W16 note + turbo whistle synthesized in scene.py from the firing and spool models. QA ok, 73.6 s, -14.1 LUFS. 27th episode (odd): full video on both platforms. Scheduled 2026-12-06 10:00 NY on YouTube + TikTok."
   angle: "\"Sixteen cylinders, four turbos, and they don't all spin up at once.\" Two narrow-angle VR8 banks on one crank; sequential turbos (two first, all four above a set rpm). Verify figures."
 
 - slug: 787b
