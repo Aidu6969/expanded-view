@@ -175,8 +175,8 @@
 
 - slug: hellcat-whine
   topic: SUPERCHARGER WHINE
-  status: in_progress
-  note: "Built 2026-12-07 with the Kokoro voice (ElevenLabs paused); whine + V8 rumble synthesized in scene.py from the pocket model (3 x fast-rotor rpm / 60 Hz); female rotor generated as the male's conjugate in rotors.py. QA ok, 63.0 s, -14.1 LUFS. 29th episode (odd): full video on both platforms. End-card title BLOWER WHINE (SUPERCHARGER WHINE did not fit the card)."
+  status: scheduled
+  note: "Built 2026-12-07 with the Kokoro voice (ElevenLabs paused); whine + V8 rumble synthesized in scene.py from the pocket model (3 x fast-rotor rpm / 60 Hz); female rotor generated as the male's conjugate in rotors.py. QA ok, 63.0 s, -14.1 LUFS. 29th episode (odd): full video on both platforms. End-card title BLOWER WHINE (SUPERCHARGER WHINE did not fit the card). Scheduled 2026-12-07 16:00 NY on YouTube + TikTok."
   angle: "\"Where the Hellcat whine comes from.\" Twin-screw supercharger driven by the crank belt; meshing rotors squeeze air -> the whine. Boost with no lag. (Replaces generic supercharger entry later in the list.)"
 
 - slug: clutch

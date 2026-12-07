@@ -58,7 +58,7 @@ META = {
              "supercharger explained", "how it works", "engineering"],
     "first_comment": "Next: how your clutch really works, what a differential does in every corner, or how oil "
                      "reaches every part of your engine? Vote below",
-    "tiktok_caption": "Where the Hellcat supercharger whine comes from: twin screws, 1,200 air bursts a second "
+    "tiktok_caption": "Where the Hellcat supercharger whine comes from: twin screws, ~1,200 air bursts a second "
                       "#hellcat #supercharger #dodge #carsoftiktok #howitworks",
     "sources": [
         "https://www.enginelabs.com/?p=97954",

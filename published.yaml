@@ -525,3 +525,22 @@
   uuid: "3050472323957213503"
   plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=3050472323957213503
   voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: hellcat-whine
+  date: 2026-12-07
+  platform: youtube
+  scheduled: "2026-12-07T16:00"
+  title: "Where the Hellcat supercharger whine comes from #hellcat #supercharger #dodge"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2026-12-07-hellcat-whine.mp4
+  metricool_id: 458132833
+  uuid: "-6135922132194866183"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=-6135922132194866183
+  voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: hellcat-whine
+  date: 2026-12-07
+  platform: tiktok
+  scheduled: "2026-12-07T16:00"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2026-12-07-hellcat-whine.mp4
+  metricool_id: 458132862
+  uuid: "-6192397414636564944"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=-6192397414636564944
+  voice: kokoro am_michael (ElevenLabs paused by owner)
