@@ -181,7 +181,8 @@
 
 - slug: clutch
   topic: THE CLUTCH
-  status: in_progress
+  status: scheduled
+  note: "Built 2026-12-08 with the Kokoro voice (ElevenLabs paused); engine hum + friction rub synthesized in scene.py. QA ok, 67.0 s, -14.2 LUFS. 30th episode (even): YouTube gets the 53.5 s cut (what+bite dropped), TikTok the full 67 s. Scheduled 2026-12-08 16:00 NY."
   angle: "What your clutch pedal actually does: a diaphragm spring clamps the friction disc between flywheel and pressure plate; the pedal pulls the plate away to disconnect the engine."
 
 - slug: engine-oil

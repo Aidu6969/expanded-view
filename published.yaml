@@ -544,3 +544,23 @@
   uuid: "-6192397414636564944"
   plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=-6192397414636564944
   voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: clutch
+  date: 2026-12-08
+  platform: youtube
+  scheduled: "2026-12-08T16:00"
+  title: "How a clutch works: what your foot actually pulls apart #cars #manual #clutch"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2026-12-08-clutch_yt.mp4
+  metricool_id: 459657164
+  uuid: "-1952842063634478130"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=-1952842063634478130
+  yt_cut: true
+  voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: clutch
+  date: 2026-12-08
+  platform: tiktok
+  scheduled: "2026-12-08T16:00"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2026-12-08-clutch.mp4
+  metricool_id: 459657215
+  uuid: "-5950123853950532209"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=-5950123853950532209
+  voice: kokoro am_michael (ElevenLabs paused by owner)
