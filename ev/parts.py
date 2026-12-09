@@ -358,3 +358,82 @@ def cyl3(cv, pj, p0, p1, r, base, alpha=1.0, edge=None, edge_w=2.0, glow=0.0, n=
     cv.drawPath(pth, paint(edge if edge is not None else shade(base, 0.3), stroke=(edge_w if edge else 1.3) * pj.s))
     if alpha < 1:
         cv.restore()
+
+
+# ----------------------------------------------------------------- surface of revolution about any 3D axis
+def axis_frame(u, ref=(1.0, 0.0, 0.0)):
+    """Orthonormal (e1, e2) perpendicular to unit axis u, with e1 along `ref` projected off u, e1 x e2 = u.
+    Angle psi about u then runs from e1 toward e2 (right-handed about u)."""
+    u = np.asarray(u, float)
+    u = u / np.linalg.norm(u)
+    r = np.asarray(ref, float)
+    e1 = r - u * (r @ u)
+    if np.linalg.norm(e1) < 1e-6:
+        r = np.array([0.0, 0.0, 1.0]) if abs(u[2]) < 0.9 else np.array([1.0, 0.0, 0.0])
+        e1 = r - u * (r @ u)
+    e1 /= np.linalg.norm(e1)
+    e2 = np.cross(u, e1)
+    return e1, e2
+
+
+def rev3_point(o, u, d, rho, psi, ref=(1.0, 0.0, 0.0)):
+    """3D point(s) at axial distance d along u from origin o, radius rho, angle psi (see axis_frame)."""
+    o, u = np.asarray(o, float), np.asarray(u, float) / np.linalg.norm(u)
+    e1, e2 = axis_frame(u, ref)
+    d, rho, psi = np.broadcast_arrays(np.asarray(d, float), np.asarray(rho, float), np.asarray(psi, float))
+    P = (o[None, :] + d.reshape(-1, 1) * u + rho.reshape(-1, 1) * (np.cos(psi).reshape(-1, 1) * e1
+                                                                     + np.sin(psi).reshape(-1, 1) * e2))
+    return P.reshape(d.shape + (3,))
+
+
+def rev3(cv, pj, o, u, ds, rs, base, alpha=1.0, n=56, edge=None, edge_w=2.0, glow=0.0, fill_a=1.0, ref=(1, 0, 0),
+         caps=True):
+    """Like rev(), but about an arbitrary axis through o with direction u (bevel gears on a tilted pin, ...).
+    Profile (ds[i], rs[i]) = (distance along u, radius)."""
+    ds, rs = np.asarray(ds, float), np.asarray(rs, float)
+    th = np.linspace(0, 2 * np.pi, n, endpoint=False)
+    rings = []
+    for d, r in zip(ds, rs):
+        P = rev3_point(o, u, np.full(n, d), np.full(n, max(r, 1e-3)), th, ref)
+        rings.append(pj(P[:, 0], P[:, 1], P[:, 2]))
+    a0 = pj(*rev3_point(o, u, ds.min(), 0.0, 0.0, ref).reshape(-1, 3)[0])
+    a1 = pj(*rev3_point(o, u, ds.max(), 0.0, 0.0, ref).reshape(-1, 3)[0])
+    ax = a1 - a0
+    if np.linalg.norm(ax) < 1e-6:
+        ax = np.array([1.0, 0.0])
+    ax = ax / np.linalg.norm(ax)
+    perp = np.array([-ax[1], ax[0]])
+    if perp[1] > 0:
+        perp = -perp
+    mid = (a0 + a1) / 2
+    R = max(rs.max(), 1e-3) * pj.s * 1.02
+    shader = lin_grad(tuple(mid + perp * R), tuple(mid - perp * R),
+                      [shade(base, 1.05), shade(base, 1.25), shade(base, 0.95), shade(base, 0.42)], [0, 0.3, 0.55, 1])
+    if alpha < 1:
+        cv.saveLayerAlpha(None, int(255 * clamp(alpha)))
+    if fill_a < 1:
+        cv.saveLayerAlpha(None, int(255 * clamp(fill_a)))
+    fill = skia.Paint(AntiAlias=True)
+    fill.setShader(shader)
+    builder = skia.OpBuilder()
+    for i in range(len(rings) - 1):
+        pth = poly_path(_hull(np.vstack([rings[i], rings[i + 1]])))
+        cv.drawPath(pth, fill)
+        builder.add(pth, skia.PathOp.kUnion_PathOp)
+    if caps:
+        # cap at whichever end faces the viewer
+        uu = np.asarray(u, float) / np.linalg.norm(u)
+        toward = (pj.depth(*uu) - pj.depth(0.0, 0.0, 0.0)) < 0
+        i_cap = int(np.argmax(ds)) if toward else int(np.argmin(ds))
+        if rs[i_cap] > 1e-3:
+            cv.drawPath(poly_path(rings[i_cap]), paint(shade(base, 1.08)))
+            cv.drawPath(poly_path(rings[i_cap]), paint(shade(base, 0.38), stroke=1.3 * pj.s))
+    if fill_a < 1:
+        cv.restore()
+    sil = builder.resolve()
+    if sil is not None:
+        if glow > 0 and edge is not None:
+            cv.drawPath(sil, paint(edge, a=0.5 * glow, stroke=edge_w * 3 * pj.s, blur=7 * pj.s))
+        cv.drawPath(sil, paint(edge if edge is not None else shade(base, 0.3), stroke=(edge_w if edge else 1.4) * pj.s))
+    if alpha < 1:
+        cv.restore()

@@ -170,30 +170,31 @@
 - slug: 787b
   topic: FOUR ROTOR
   status: scheduled
-  note: "Built 2026-12-06 with the Kokoro voice (ElevenLabs paused); four-rotor note synthesized in scene.py from the firing model, peripheral exhaust port modelled in wankel.py. QA ok, 69.3 s, -14.1 LUFS. 28th episode (even): YouTube gets the 52 s cut (what+intake+result dropped), TikTok the full 69 s. Scheduled 2026-12-06 16:00 NY."
+  note: "POSTS FAILED at publish time (Metricool account limit, hit 2026-12-06); never went live, needs re-posting. Built 2026-12-06 with the Kokoro voice (ElevenLabs paused); four-rotor note synthesized in scene.py from the firing model, peripheral exhaust port modelled in wankel.py. QA ok, 69.3 s, -14.1 LUFS. 28th episode (even): YouTube gets the 52 s cut (what+intake+result dropped), TikTok the full 69 s. Scheduled 2026-12-06 16:00 NY."
   angle: "\"The loudest car to win Le Mans.\" Mazda 787B R26B four-rotor: why rotaries scream (exhaust ports opened by the rotor, high rpm), variable intake runners. Verify race facts."
 
 - slug: hellcat-whine
   topic: SUPERCHARGER WHINE
   status: scheduled
-  note: "Built 2026-12-07 with the Kokoro voice (ElevenLabs paused); whine + V8 rumble synthesized in scene.py from the pocket model (3 x fast-rotor rpm / 60 Hz); female rotor generated as the male's conjugate in rotors.py. QA ok, 63.0 s, -14.1 LUFS. 29th episode (odd): full video on both platforms. End-card title BLOWER WHINE (SUPERCHARGER WHINE did not fit the card). Scheduled 2026-12-07 16:00 NY on YouTube + TikTok."
+  note: "POSTS FAILED at publish time (Metricool account limit, hit 2026-12-06); never went live, needs re-posting. Built 2026-12-07 with the Kokoro voice (ElevenLabs paused); whine + V8 rumble synthesized in scene.py from the pocket model (3 x fast-rotor rpm / 60 Hz); female rotor generated as the male's conjugate in rotors.py. QA ok, 63.0 s, -14.1 LUFS. 29th episode (odd): full video on both platforms. End-card title BLOWER WHINE (SUPERCHARGER WHINE did not fit the card). Scheduled 2026-12-07 16:00 NY on YouTube + TikTok."
   angle: "\"Where the Hellcat whine comes from.\" Twin-screw supercharger driven by the crank belt; meshing rotors squeeze air -> the whine. Boost with no lag. (Replaces generic supercharger entry later in the list.)"
 
 - slug: clutch
   topic: THE CLUTCH
   status: scheduled
-  note: "Built 2026-12-08 with the Kokoro voice (ElevenLabs paused); engine hum + friction rub synthesized in scene.py. QA ok, 67.0 s, -14.2 LUFS. 30th episode (even): YouTube gets the 53.5 s cut (what+bite dropped), TikTok the full 67 s. Scheduled 2026-12-08 16:00 NY."
+  note: "POSTS FAILED at publish time (Metricool account limit, hit 2026-12-06); never went live, needs re-posting. Built 2026-12-08 with the Kokoro voice (ElevenLabs paused); engine hum + friction rub synthesized in scene.py. QA ok, 67.0 s, -14.2 LUFS. 30th episode (even): YouTube gets the 53.5 s cut (what+bite dropped), TikTok the full 67 s. Scheduled 2026-12-08 16:00 NY."
   angle: "What your clutch pedal actually does: a diaphragm spring clamps the friction disc between flywheel and pressure plate; the pedal pulls the plate away to disconnect the engine."
 
 - slug: engine-oil
   topic: OIL SYSTEM
   status: scheduled
-  note: "Built 2026-12-09 with the Kokoro voice (ElevenLabs paused); cruise hum, oil flow and metal grind synthesized in scene.py; bearing film from the half-Sommerfeld solution. QA ok, 73.5 s, -14.3 LUFS. 31st episode (odd): full video on both platforms. Scheduled 2026-12-09 10:00 NY on YouTube + TikTok."
+  note: "POSTS FAILED at publish time (Metricool account limit, hit 2026-12-06); never went live, needs re-posting. Built 2026-12-09 with the Kokoro voice (ElevenLabs paused); cruise hum, oil flow and metal grind synthesized in scene.py; bearing film from the half-Sommerfeld solution. QA ok, 73.5 s, -14.3 LUFS. 31st episode (odd): full video on both platforms. Scheduled 2026-12-09 10:00 NY on YouTube + TikTok."
   angle: "How oil reaches every moving part of your engine: sump -> pickup -> pump -> filter -> main gallery -> crank bearings, cams, back to the sump."
 
 - slug: differential
   topic: THE DIFFERENTIAL
-  status: queued
+  status: ready
+  note: "Built 2026-12-09 with the Kokoro voice (ElevenLabs paused); car roll, gear whine and ice-spin synthesized in scene.py; real bevel kinematics (11:41 ring and pinion, 16 T side gears, 10 T spiders, carrier = average). QA ok, 73.0 s, -14.2 LUFS. 32nd episode (even): YouTube cut drops what+dist (62.5 s; drop rehook too if a shorter cut is wanted), TikTok the full 73 s. NOT scheduled: Metricool free-plan limit hit on 2026-12-06 (every post since failed at publish time). Post once the limit is lifted."
   angle: "\"Your wheels travel different distances in every corner.\" Open diff: ring gear, carrier, spider gears; the one-wheel-spin weakness; tease limited slip."
 
 - slug: disc-brakes
