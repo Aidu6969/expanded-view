@@ -187,7 +187,7 @@
 
 - slug: engine-oil
   topic: OIL SYSTEM
-  status: queued
+  status: in_progress
   angle: "How oil reaches every moving part of your engine: sump -> pickup -> pump -> filter -> main gallery -> crank bearings, cams, back to the sump."
 
 - slug: differential
