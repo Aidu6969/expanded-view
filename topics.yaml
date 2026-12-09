@@ -187,7 +187,8 @@
 
 - slug: engine-oil
   topic: OIL SYSTEM
-  status: in_progress
+  status: scheduled
+  note: "Built 2026-12-09 with the Kokoro voice (ElevenLabs paused); cruise hum, oil flow and metal grind synthesized in scene.py; bearing film from the half-Sommerfeld solution. QA ok, 73.5 s, -14.3 LUFS. 31st episode (odd): full video on both platforms. Scheduled 2026-12-09 10:00 NY on YouTube + TikTok."
   angle: "How oil reaches every moving part of your engine: sump -> pickup -> pump -> filter -> main gallery -> crank bearings, cams, back to the sump."
 
 - slug: differential

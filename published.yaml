@@ -564,3 +564,22 @@
   uuid: "-5950123853950532209"
   plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=-5950123853950532209
   voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: engine-oil
+  date: 2026-12-09
+  platform: youtube
+  scheduled: "2026-12-09T10:00"
+  title: "How engine oil works: why your crankshaft never touches its bearings #cars #engine #oil"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2026-12-09-engine-oil.mp4
+  metricool_id: 460542764
+  uuid: "1210309182583161850"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=1210309182583161850
+  voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: engine-oil
+  date: 2026-12-09
+  platform: tiktok
+  scheduled: "2026-12-09T10:00"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2026-12-09-engine-oil.mp4
+  metricool_id: 460542776
+  uuid: "-8825899965094935095"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=-8825899965094935095
+  voice: kokoro am_michael (ElevenLabs paused by owner)
