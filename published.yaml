@@ -591,3 +591,23 @@
   uuid: "-8825899965094935095"
   plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=-8825899965094935095
   voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: differential
+  date: 2026-12-22
+  platform: youtube
+  scheduled: "2027-01-01T10:00"
+  title: "How a differential works: why your wheels don't fight in corners #cars #differential #howitworks"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2027-01-01-differential_yt.mp4
+  metricool_id: 480892132
+  uuid: "6111733599930827746"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=6111733599930827746
+  yt_cut: true
+  voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: differential
+  date: 2026-12-22
+  platform: tiktok
+  scheduled: "2027-01-01T10:00"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2027-01-01-differential.mp4
+  metricool_id: 480892205
+  uuid: "8993032421124228338"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=8993032421124228338
+  voice: kokoro am_michael (ElevenLabs paused by owner)

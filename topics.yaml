@@ -193,8 +193,8 @@
 
 - slug: differential
   topic: THE DIFFERENTIAL
-  status: ready
-  note: "Built 2026-12-09 with the Kokoro voice (ElevenLabs paused); car roll, gear whine and ice-spin synthesized in scene.py; real bevel kinematics (11:41 ring and pinion, 16 T side gears, 10 T spiders, carrier = average). QA ok, 73.0 s, -14.2 LUFS. 32nd episode (even): YouTube cut drops what+dist (62.5 s; drop rehook too if a shorter cut is wanted), TikTok the full 73 s. NOT scheduled: Metricool free-plan limit hit on 2026-12-06 (every post since failed at publish time). Post once the limit is lifted."
+  status: scheduled
+  note: "Built 2026-12-09 with the Kokoro voice (ElevenLabs paused); car roll, gear whine and ice-spin synthesized in scene.py; real bevel kinematics (11:41 ring and pinion, 16 T side gears, 10 T spiders, carrier = average). Rebuilt 2026-12-22 (ok, 73.0 s, -14.2 LUFS). 32nd episode (even): YouTube gets the 62.5 s cut (what+dist dropped), TikTok the full 73 s. December Metricool limit (20 posts) still used up, so scheduled for 2027-01-01 10:00 NY, the first slot after the monthly reset."
   angle: "\"Your wheels travel different distances in every corner.\" Open diff: ring gear, carrier, spider gears; the one-wheel-spin weakness; tease limited slip."
 
 - slug: disc-brakes
