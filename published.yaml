@@ -611,3 +611,22 @@
   uuid: "8993032421124228338"
   plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=8993032421124228338
   voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: disc-brakes
+  date: 2026-12-25
+  platform: youtube
+  scheduled: "2027-01-01T16:00"
+  title: "How disc brakes work: how 70 lb of foot stops a two-ton car #cars #brakes #howitworks"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2027-01-01-disc-brakes.mp4
+  metricool_id: 485346881
+  uuid: "-3589751496097381185"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=-3589751496097381185
+  voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: disc-brakes
+  date: 2026-12-25
+  platform: tiktok
+  scheduled: "2027-01-01T16:00"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2027-01-01-disc-brakes.mp4
+  metricool_id: 485346897
+  uuid: "2410906400944373840"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=2410906400944373840
+  voice: kokoro am_michael (ElevenLabs paused by owner)
