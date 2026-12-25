@@ -199,7 +199,8 @@
 
 - slug: disc-brakes
   topic: DISC BRAKES
-  status: queued
+  status: in_progress
+  note: "Built 2026-12-25 with the Kokoro voice (ElevenLabs paused); car brake roll, rotor hum and vane air synthesized in scene.py. One-scale schematic (60 px/in): 6.2:1 pedal, 1 in master bore, 2 in caliper piston (4x area), floating caliper, vented rotor. QA ok, 74.2 s, -14.2 LUFS. 33rd episode (odd): full video on both platforms."
   angle: "\"Your foot can't stop a two-ton car. Hydraulics multiply it.\" Master cylinder, pistons area ratio, caliper, pads clamping the rotor."
 
 - slug: torque-converter
