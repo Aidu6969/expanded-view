@@ -630,3 +630,23 @@
   uuid: "2410906400944373840"
   plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=2410906400944373840
   voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: torque-converter
+  date: 2026-12-25
+  platform: youtube
+  scheduled: "2027-01-02T10:00"
+  title: "How a torque converter works: why your automatic doesn't stall #cars #automatic #howitworks"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2027-01-02-torque-converter_yt.mp4
+  metricool_id: 485785691
+  uuid: "-6573496670876774716"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=-6573496670876774716
+  yt_cut: true
+  voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: torque-converter
+  date: 2026-12-25
+  platform: tiktok
+  scheduled: "2027-01-02T10:00"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2027-01-02-torque-converter.mp4
+  metricool_id: 485785755
+  uuid: "-7576778280331623830"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=-7576778280331623830
+  voice: kokoro am_michael (ElevenLabs paused by owner)
