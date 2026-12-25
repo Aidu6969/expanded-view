@@ -205,7 +205,8 @@
 
 - slug: torque-converter
   topic: TORQUE CONVERTER
-  status: queued
+  status: in_progress
+  note: "Built 2026-12-25 with the Kokoro voice (ElevenLabs paused); idle engine note + fluid churn synthesized in scene.py from the rpm/slip model. Driver's-seat POV hook -> half-section (impeller, turbine, stator on one-way clutch, lock-up clutch) with slip-driven circulation, push-vs-brake bar, unrolled blade strip (stator reverses the backward jet, then freewheels). QA ok, 71.9 s, -14.2 LUFS. 34th episode (even): YouTube gets the 63 s cut (what+lockup dropped), TikTok the full 72 s. December Metricool limit still used up, so scheduled for 2027-01-02 10:00 NY (Jan 1 slots taken)."
   angle: "\"How an automatic car sits still in drive without stalling.\" Impeller, turbine, stator; fluid coupling; lock-up clutch."
 
 - slug: timing-belt
