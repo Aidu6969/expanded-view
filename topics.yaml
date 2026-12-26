@@ -217,7 +217,8 @@
 
 - slug: landing-gear
   topic: LANDING GEAR
-  status: queued
+  status: scheduled
+  note: "Built 2026-12-26 with the Kokoro voice (ElevenLabs paused); airflow, hydraulic pump whine, uplock latch, over-centre thunks and free-fall rush synthesized in scene.py. Dusk final-approach hook (hydraulics 3,000 -> 0, gear still drops and locks) -> front view of a side-retracting main gear with real linkage kinematics (circle-intersection brace knee, 5 deg past centre, crank-arm actuator, uplock hook), knee magnifier, landing-load test, manual-extension handle + gravity free-fall. QA ok, 65.1 s, -14.2 LUFS. 36th episode (even): YouTube gets the 62.7 s cut ('what' dropped; 'down' kept for continuity), TikTok the full 65 s. December Metricool limit still treated as used up, so scheduled for 2027-01-03 10:00 NY."
   angle: "How a plane folds its wheels away: hydraulic actuator swings the strut into the wheel well, an uplock catches it; for landing, gravity plus hydraulics bring it down and a downlock holds it."
 
 - slug: jet-engine
