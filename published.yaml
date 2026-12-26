@@ -669,3 +669,23 @@
   uuid: "-5210312324898730878"
   plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=-5210312324898730878
   voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: landing-gear
+  date: 2026-12-26
+  platform: youtube
+  scheduled: "2027-01-03T10:00"
+  title: "How landing gear works: why it comes down with no hydraulics #aviation #planes #howitworks"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2027-01-03-landing-gear_yt.mp4
+  metricool_id: 487054256
+  uuid: "8484909197360908041"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=8484909197360908041
+  yt_cut: true
+  voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: landing-gear
+  date: 2026-12-26
+  platform: tiktok
+  scheduled: "2027-01-03T10:00"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2027-01-03-landing-gear.mp4
+  metricool_id: 487054281
+  uuid: "6407242493461416176"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=6407242493461416176
+  voice: kokoro am_michael (ElevenLabs paused by owner)
