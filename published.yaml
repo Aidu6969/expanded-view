@@ -650,3 +650,22 @@
   uuid: "-7576778280331623830"
   plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=-7576778280331623830
   voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: timing-belt
+  date: 2026-12-26
+  platform: youtube
+  scheduled: "2027-01-02T16:00"
+  title: "What happens when a timing belt breaks? (interference engines) #cars #engine #howitworks"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2026-12-26-timing-belt.mp4
+  metricool_id: 486540659
+  uuid: "-4189395961846807506"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=-4189395961846807506
+  voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: timing-belt
+  date: 2026-12-26
+  platform: tiktok
+  scheduled: "2027-01-02T16:00"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2026-12-26-timing-belt.mp4
+  metricool_id: 486540678
+  uuid: "-5210312324898730878"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=-5210312324898730878
+  voice: kokoro am_michael (ElevenLabs paused by owner)

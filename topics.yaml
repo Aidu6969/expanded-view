@@ -211,7 +211,8 @@
 
 - slug: timing-belt
   topic: INTERFERENCE ENGINES
-  status: in_progress
+  status: scheduled
+  note: "Built 2026-12-26 with the Kokoro voice (ElevenLabs paused); cruise note, belt snap, valve strike and valvetrain ticks synthesized in scene.py. Front schematic with real slider-crank + half-speed cam kinematics; belt breaks at 125 deg crank, crown meets the stuck valve on 'slams'. QA ok, 68.3 s, -14.2 LUFS. End-card TOPIC is INTERFERENCE (the full phrase is too wide for the end card). 35th episode (odd): full video on both platforms. December Metricool limit still treated as used up, so scheduled for 2027-01-02 16:00 NY."
   angle: "\"Why a snapped timing belt can wreck an engine in a second.\" Belt syncs crank and cams; valves and pistons share space."
 
 - slug: landing-gear
