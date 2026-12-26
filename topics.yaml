@@ -211,7 +211,7 @@
 
 - slug: timing-belt
   topic: INTERFERENCE ENGINES
-  status: queued
+  status: in_progress
   angle: "\"Why a snapped timing belt can wreck an engine in a second.\" Belt syncs crank and cams; valves and pistons share space."
 
 - slug: landing-gear
