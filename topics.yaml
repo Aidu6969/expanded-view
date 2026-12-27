@@ -223,7 +223,7 @@
 
 - slug: jet-engine
   topic: THE TURBOFAN
-  status: queued
+  status: in_progress
   angle: "\"Most of a jet engine's thrust never touches fire.\" Fan, bypass air, compressor, combustor, turbine driving shafts."
 
 - slug: radial-engine
