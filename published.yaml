@@ -689,3 +689,22 @@
   uuid: "6407242493461416176"
   plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=6407242493461416176
   voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: jet-engine
+  date: 2026-12-27
+  platform: youtube
+  scheduled: "2027-01-03T16:00"
+  title: "How a jet engine works: most of the thrust never touches fire #aviation #jetengine #howitworks"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2027-01-03-jet-engine.mp4
+  metricool_id: 487939758
+  uuid: "-3223796406566105684"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=-3223796406566105684
+  voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: jet-engine
+  date: 2026-12-27
+  platform: tiktok
+  scheduled: "2027-01-03T16:00"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2027-01-03-jet-engine.mp4
+  metricool_id: 487939795
+  uuid: "6272658198384560150"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=6272658198384560150
+  voice: kokoro am_michael (ElevenLabs paused by owner)

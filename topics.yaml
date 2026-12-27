@@ -223,7 +223,8 @@
 
 - slug: jet-engine
   topic: THE TURBOFAN
-  status: in_progress
+  status: scheduled
+  note: "Built 2026-12-27 with the Kokoro voice (ElevenLabs paused); takeoff roar, ignition whoomp and core rumble synthesized in scene.py. Night takeoff-roll hook into the fan -> x-ray (cold air around the fire) -> camera swings round the same 3D two-spool turbofan; speed-profiled particle streams, 40x pressure readout, shaft power pulses, 10:1 bypass tally, thrust bar, efficiency comparison. QA ok, 66.0 s, -14.3 LUFS. 37th episode (odd): full video on both platforms. December Metricool limit still treated as used up, so scheduled for 2027-01-03 16:00 NY."
   angle: "\"Most of a jet engine's thrust never touches fire.\" Fan, bypass air, compressor, combustor, turbine driving shafts."
 
 - slug: radial-engine
