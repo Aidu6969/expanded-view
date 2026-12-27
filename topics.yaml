@@ -229,7 +229,8 @@
 
 - slug: radial-engine
   topic: RADIAL ENGINE
-  status: in_progress
+  status: scheduled
+  note: "Built 2026-12-27 with the Kokoro voice (ElevenLabs paused); radial note (firing model, 80-degree pulses), per-firing pops and an 18-cylinder outro note synthesized in scene.py. Sunrise airfield head-on hook (engine counts 5/7/9, 8 crossed out) -> x-ray front section with real master + link rod kinematics; crank keyed so each cylinder fires on its spoken number; {9/2} skip-one star vs 8-cylinder square + uneven gap timeline. QA ok, 66.5 s, -14.2 LUFS. 38th episode (even): YouTube gets the 64.3 s cut (what dropped), TikTok the full 66.5 s. Jan 1-3 slots full, so scheduled for 2027-01-04 10:00 NY (January: 14 of 20 Metricool posts booked)."
   angle: "Why old planes had engines shaped like stars: cylinders around one crank, a master rod and link rods, odd number of cylinders so firing alternates."
 
 - slug: garbage-truck

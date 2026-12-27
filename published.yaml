@@ -708,3 +708,23 @@
   uuid: "6272658198384560150"
   plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=6272658198384560150
   voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: radial-engine
+  date: 2026-12-27
+  platform: youtube
+  scheduled: "2027-01-04T10:00"
+  title: "Why radial engines always have an odd number of cylinders #aviation #engine #howitworks"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2027-01-04-radial-engine_yt.mp4
+  metricool_id: 488508025
+  uuid: "-5636529687282496000"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=-5636529687282496000
+  yt_cut: true
+  voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: radial-engine
+  date: 2026-12-27
+  platform: tiktok
+  scheduled: "2027-01-04T10:00"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2027-01-04-radial-engine.mp4
+  metricool_id: 488508080
+  uuid: "-8605675646473715453"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=-8605675646473715453
+  voice: kokoro am_michael (ElevenLabs paused by owner)
