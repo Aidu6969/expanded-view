@@ -728,3 +728,22 @@
   uuid: "-8605675646473715453"
   plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=-8605675646473715453
   voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: garbage-truck
+  date: 2026-12-28
+  platform: youtube
+  scheduled: "2027-01-04T16:00"
+  title: "How a garbage truck actually works (where does the trash go?) #garbagetruck #howitworks #trucks"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2027-01-04-garbage-truck.mp4
+  metricool_id: 489615056
+  uuid: "-3688820434355993858"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=-3688820434355993858
+  voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: garbage-truck
+  date: 2026-12-28
+  platform: tiktok
+  scheduled: "2027-01-04T16:00"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2027-01-04-garbage-truck.mp4
+  metricool_id: 489615088
+  uuid: "9185476772101900878"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=9185476772101900878
+  voice: kokoro am_michael (ElevenLabs paused by owner)

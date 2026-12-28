@@ -235,7 +235,8 @@
 
 - slug: garbage-truck
   topic: COMPACTOR
-  status: in_progress
+  status: scheduled
+  note: "Built 2026-12-28 with the Kokoro voice (ElevenLabs paused); diesel idle, hydraulic whine (from the panel-speed model), bag thumps, box crunch and load slide synthesized in scene.py. Side-section sweep-and-slide kinematics, ejector steps forward only at the RELIEF mark. QA ok, 68.4 s, -14.2 LUFS. 39th episode (odd): full video on both platforms. December Metricool limit still treated as used up, so scheduled for 2027-01-04 16:00 NY (January: 16 of 20 Metricool posts booked)."
   angle: "What happens to your trash inside a garbage truck: the packer blade sweeps it in and a hydraulic panel crushes it toward the front; ejector plate empties it at the dump."
 
 - slug: limited-slip
