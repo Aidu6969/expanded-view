@@ -235,7 +235,7 @@
 
 - slug: garbage-truck
   topic: COMPACTOR
-  status: queued
+  status: in_progress
   angle: "What happens to your trash inside a garbage truck: the packer blade sweeps it in and a hydraulic panel crushes it toward the front; ejector plate empties it at the dump."
 
 - slug: limited-slip
