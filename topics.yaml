@@ -241,7 +241,8 @@
 
 - slug: limited-slip
   topic: LIMITED SLIP
-  status: in_progress
+  status: scheduled
+  note: "Built 2026-12-29 with the Kokoro voice (ElevenLabs paused); engine rev, ice spin, plate grind and pull-away synthesized in scene.py. Night snowy-street rear-view hook -> flat rear section of a clutch-type LSD (packs built plate by plate, preload springs), case = average speed tiles, torque bars (slower wheel = ice + clutch), ramp inset, top-down understeer. QA ok, 64.8 s, -14.2 LUFS. 40th episode (even): YouTube gets the 54.6 s cut (what+ramps dropped), TikTok the full 64.8 s. December Metricool limit still treated as used up, so scheduled for 2027-01-05 10:00 NY (January: 18 of 20 Metricool posts booked)."
   angle: "\"The fix for one-wheel peel.\" Clutch-pack LSD preload, torque bias vs open diff."
 
 - slug: planetary-gearset

@@ -747,3 +747,23 @@
   uuid: "9185476772101900878"
   plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=9185476772101900878
   voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: limited-slip
+  date: 2026-12-29
+  platform: youtube
+  scheduled: "2027-01-05T10:00"
+  title: "How a limited slip differential works (it can't see grip) #cars #lsd #howitworks"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2027-01-05-limited-slip_yt.mp4
+  metricool_id: 491725812
+  uuid: "-3557064146411370262"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=-3557064146411370262
+  yt_cut: true
+  voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: limited-slip
+  date: 2026-12-29
+  platform: tiktok
+  scheduled: "2027-01-05T10:00"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2027-01-05-limited-slip.mp4
+  metricool_id: 491725847
+  uuid: "5912452109646842547"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=5912452109646842547
+  voice: kokoro am_michael (ElevenLabs paused by owner)
