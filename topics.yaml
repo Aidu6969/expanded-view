@@ -247,7 +247,8 @@
 
 - slug: planetary-gearset
   topic: PLANETARY GEARS
-  status: in_progress
+  status: scheduled
+  note: "Built 2026-12-29 with the Kokoro voice (ElevenLabs paused); idle and gear whine (pitch from the sun speed) synthesized in scene.py. Dusk driveway side profile + selector P->R hook, transmission x-ray section (constant mesh), face-on 30/18/66 gearset with Willis kinematics: ring held (low), carrier held (reverse), two locked (direct). QA ok, 62.4 s, -14.2 LUFS. 41st episode (odd): full video on both platforms. December Metricool limit still treated as used up, so scheduled for 2027-01-05 16:00 NY (January: 20 of 20 Metricool posts booked)."
   angle: "\"Three ways out of one set of gears.\" Sun, planets, ring, carrier; holding one member gives different ratios."
 
 - slug: bike-derailleur

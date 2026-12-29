@@ -767,3 +767,22 @@
   uuid: "5912452109646842547"
   plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=5912452109646842547
   voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: planetary-gearset
+  date: 2026-12-29
+  platform: youtube
+  scheduled: "2027-01-05T16:00"
+  title: "How planetary gears work (and how your automatic does reverse) #cars #gears #howitworks"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2027-01-05-planetary-gearset.mp4
+  metricool_id: 492541919
+  uuid: "-913762245330187968"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=-913762245330187968
+  voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: planetary-gearset
+  date: 2026-12-29
+  platform: tiktok
+  scheduled: "2027-01-05T16:00"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2027-01-05-planetary-gearset.mp4
+  metricool_id: 492541945
+  uuid: "994049915033699583"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=994049915033699583
+  voice: kokoro am_michael (ElevenLabs paused by owner)
