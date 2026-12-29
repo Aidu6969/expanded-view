@@ -247,7 +247,7 @@
 
 - slug: planetary-gearset
   topic: PLANETARY GEARS
-  status: queued
+  status: in_progress
   angle: "\"Three ways out of one set of gears.\" Sun, planets, ring, carrier; holding one member gives different ratios."
 
 - slug: bike-derailleur
