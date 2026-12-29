@@ -241,7 +241,7 @@
 
 - slug: limited-slip
   topic: LIMITED SLIP
-  status: queued
+  status: in_progress
   angle: "\"The fix for one-wheel peel.\" Clutch-pack LSD preload, torque bias vs open diff."
 
 - slug: planetary-gearset
