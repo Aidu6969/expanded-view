@@ -259,7 +259,8 @@
 
 - slug: wastegate
   topic: WASTEGATE
-  status: in_progress
+  status: scheduled
+  note: "Built 2026-12-30 with the Kokoro voice (ElevenLabs paused); engine pulls, turbo whistle (pitch from the boost model), bypass rush, solenoid ticks and overspeed crash synthesized in scene.py. Daytime driver's-eye on-ramp hook (boost needle stops dead) -> flat turbo cutaway with engine + runaway loop (gate disabled, overspeed) -> internal wastegate door, actuator can section, boost hose, force bars, live boost trace on the spring line -> ECU bleed solenoid. QA ok, 65.4 s, -14.1 LUFS. 43rd episode (odd): full video on both platforms. January's 20 Metricool posts are all booked, so scheduled for 2027-02-01 16:00 NY (after the derailleur at 10:00; February: 4 of 20 booked). Topic queue is now EMPTY."
   angle: "\"The valve that stops a turbo from destroying the engine.\" Actuator diaphragm vs spring, boost reference, bypass flap; electronic wastegates."
 
 # ---- PARKED (out of scope: not vehicles, or covered elsewhere). Never build.

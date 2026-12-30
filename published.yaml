@@ -806,3 +806,22 @@
   uuid: "-7440468733448990836"
   plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=-7440468733448990836
   voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: wastegate
+  date: 2026-12-30
+  platform: youtube
+  scheduled: "2027-02-01T16:00"
+  title: "How a turbo wastegate works (the boost opens its own door) #turbo #cars #howitworks"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2027-02-01-wastegate.mp4
+  metricool_id: 494578959
+  uuid: "3236562095799422542"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=3236562095799422542
+  voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: wastegate
+  date: 2026-12-30
+  platform: tiktok
+  scheduled: "2027-02-01T16:00"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2027-02-01-wastegate.mp4
+  metricool_id: 494579029
+  uuid: "-1390424360199763904"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=-1390424360199763904
+  voice: kokoro am_michael (ElevenLabs paused by owner)
