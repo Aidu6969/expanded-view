@@ -253,7 +253,8 @@
 
 - slug: bike-derailleur
   topic: DERAILLEUR
-  status: in_progress
+  status: scheduled
+  note: "Built 2026-12-30 with the Kokoro voice (ElevenLabs paused); freewheel ticks, chain whir and shift clacks synthesized in scene.py. Sunrise hill-climb hook -> side view with a solved constant-length chain loop -> rear-view parallelogram (cable on the shortening diagonal) -> side close-up of the ramp carrying the chain up -> downshift with the cage swinging back (solved). QA ok, 66.2 s, -14.2 LUFS. 42nd episode (even): YouTube gets the 57 s cut (what+problem dropped), TikTok the full 66 s. January's 20 Metricool posts were all booked (Jan 1-5), so scheduled for 2027-02-01 10:00 NY, the first slot after the monthly reset (a Jan 6 slot would fail at publish time on the free plan)."
   angle: "\"How a chain jumps gears while you pedal.\" Parallelogram, cable tension, ramps and pins on the cassette."
 
 - slug: wastegate

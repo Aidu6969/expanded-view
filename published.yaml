@@ -786,3 +786,23 @@
   uuid: "994049915033699583"
   plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=994049915033699583
   voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: bike-derailleur
+  date: 2026-12-30
+  platform: youtube
+  scheduled: "2027-02-01T10:00"
+  title: "How a bike derailleur works (it never touches the gear) #cycling #bike #howitworks"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2027-02-01-bike-derailleur_yt.mp4
+  metricool_id: 493766798
+  uuid: "2864762730469412745"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=2864762730469412745
+  yt_cut: true
+  voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: bike-derailleur
+  date: 2026-12-30
+  platform: tiktok
+  scheduled: "2027-02-01T10:00"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2027-02-01-bike-derailleur.mp4
+  metricool_id: 493766861
+  uuid: "-7440468733448990836"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=-7440468733448990836
+  voice: kokoro am_michael (ElevenLabs paused by owner)
