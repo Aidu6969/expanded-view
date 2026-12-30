@@ -253,7 +253,7 @@
 
 - slug: bike-derailleur
   topic: DERAILLEUR
-  status: queued
+  status: in_progress
   angle: "\"How a chain jumps gears while you pedal.\" Parallelogram, cable tension, ramps and pins on the cassette."
 
 - slug: wastegate
