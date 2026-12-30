@@ -259,7 +259,7 @@
 
 - slug: wastegate
   topic: WASTEGATE
-  status: queued
+  status: in_progress
   angle: "\"The valve that stops a turbo from destroying the engine.\" Actuator diaphragm vs spring, boost reference, bypass flap; electronic wastegates."
 
 # ---- PARKED (out of scope: not vehicles, or covered elsewhere). Never build.
