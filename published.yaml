@@ -825,3 +825,23 @@
   uuid: "-1390424360199763904"
   plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=-1390424360199763904
   voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: dual-clutch
+  date: 2026-12-31
+  platform: youtube
+  scheduled: "2027-02-02T10:00"
+  title: "How a dual clutch transmission works (the next gear is already in) #cars #dct #howitworks"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2027-02-02-dual-clutch_yt.mp4
+  yt_cut: true
+  metricool_id: 495819757
+  uuid: "8993109946916228289"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=8993109946916228289
+  voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: dual-clutch
+  date: 2026-12-31
+  platform: tiktok
+  scheduled: "2027-02-02T10:00"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2027-02-02-dual-clutch.mp4
+  metricool_id: 495819815
+  uuid: "-8744512660717221545"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=-8744512660717221545
+  voice: kokoro am_michael (ElevenLabs paused by owner)
