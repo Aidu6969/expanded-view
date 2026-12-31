@@ -263,6 +263,12 @@
   note: "Built 2026-12-30 with the Kokoro voice (ElevenLabs paused); engine pulls, turbo whistle (pitch from the boost model), bypass rush, solenoid ticks and overspeed crash synthesized in scene.py. Daytime driver's-eye on-ramp hook (boost needle stops dead) -> flat turbo cutaway with engine + runaway loop (gate disabled, overspeed) -> internal wastegate door, actuator can section, boost hose, force bars, live boost trace on the spring line -> ECU bleed solenoid. QA ok, 65.4 s, -14.1 LUFS. 43rd episode (odd): full video on both platforms. January's 20 Metricool posts are all booked, so scheduled for 2027-02-01 16:00 NY (after the derailleur at 10:00; February: 4 of 20 booked). Topic queue is now EMPTY."
   angle: "\"The valve that stops a turbo from destroying the engine.\" Actuator diaphragm vs spring, boost reference, bypass flap; electronic wastegates."
 
+- slug: dual-clutch
+  topic: DUAL CLUTCH
+  status: in_progress
+  note: "Added 2026-12-31 by the scheduled run (queue was empty; teased in the wastegate first comment). Built with the Kokoro voice (ElevenLabs paused), engine note synthesized in scene.py. Night race-track side-on hook (paddle 3->4->5, push trace with no gap vs dashed manual) -> manual-shift gap graph -> 3/4 gear train: odd clutch | engine plate | even clutch, inner odd shaft (3rd, 1st) inside hollow even shaft (2nd, 4th), output shaft with collars, live shaft-speed bars, clutch swap with the engine matching 2nd, 3rd lined up, downshift swap back to 1st. QA ok, 64.5 s, -14.2 LUFS. 44th episode (even): YouTube gets the 55.9 s cut (drops 'next')."
+  angle: "\"The next gear is already in.\" Odd/even halves on nested input shafts, two clutches, preselection, clutch swap with no torque gap; unanticipated downshifts are slower."
+
 # ---- PARKED (out of scope: not vehicles, or covered elsewhere). Never build.
 
 - slug: sewing-machine
