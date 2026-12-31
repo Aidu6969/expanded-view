@@ -269,6 +269,11 @@
   note: "Added 2026-12-31 by the scheduled run (queue was empty; teased in the wastegate first comment). Built with the Kokoro voice (ElevenLabs paused), engine note synthesized in scene.py. Night race-track side-on hook (paddle 3->4->5, push trace with no gap vs dashed manual) -> manual-shift gap graph -> 3/4 gear train: odd clutch | engine plate | even clutch, inner odd shaft (3rd, 1st) inside hollow even shaft (2nd, 4th), output shaft with collars, live shaft-speed bars, clutch swap with the engine matching 2nd, 3rd lined up, downshift swap back to 1st. QA ok, 64.5 s, -14.2 LUFS. 44th episode (even): YouTube gets the 55.9 s cut (drops 'next'). January's 20 Metricool posts are booked, so scheduled for 2027-02-02 10:00 NY (February: 6 of 20 booked). Topic queue is EMPTY again."
   angle: "\"The next gear is already in.\" Odd/even halves on nested input shafts, two clutches, preselection, clutch swap with no torque gap; unanticipated downshifts are slower."
 
+- slug: moto-gearbox
+  topic: SEQUENTIAL
+  status: in_progress
+  angle: "\"Neutral isn't at the bottom, it's hiding between first and second. Why?\" Constant mesh + dog rings, ratchet turns the shift drum, grooves steer the forks, one click = one step; neutral = half-step stop with no dogs engaged; panic stomp always lands in 1st (engine braking)."
+
 # ---- PARKED (out of scope: not vehicles, or covered elsewhere). Never build.
 
 - slug: sewing-machine
