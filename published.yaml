@@ -864,3 +864,23 @@
   uuid: "5200466347605117835"
   plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=5200466347605117835
   voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: carburetor
+  date: 2027-01-01
+  platform: youtube
+  scheduled: "2027-02-03T10:00"
+  title: "How a carburetor works (the engine doesn't suck the fuel in) #cars #carburetor #howitworks"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2027-02-03-carburetor_yt.mp4
+  yt_cut: true
+  metricool_id: 497469216
+  uuid: "7693751474589942558"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=7693751474589942558
+  voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: carburetor
+  date: 2027-01-01
+  platform: tiktok
+  scheduled: "2027-02-03T10:00"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2027-02-03-carburetor.mp4
+  metricool_id: 497469257
+  uuid: "2237113384228045773"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=2237113384228045773
+  voice: kokoro am_michael (ElevenLabs paused by owner)

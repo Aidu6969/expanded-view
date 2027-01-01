@@ -58,7 +58,7 @@ META = {
         "Have you ever had to rebuild or tune a carburetor?"
     ),
     "tags": ["how a carburetor works", "carburetor explained", "carburetor", "venturi effect", "how carbs work",
-             "float bowl", "choke", "carburetor vs fuel injection", "bernoulli principle", "classic cars",
+             "float bowl", "choke", "carburetor animation", "bernoulli principle", "classic cars",
              "engineering explained"],
     "first_comment": "Next: how an intercooler cools boost, how a motorcycle quickshifter shifts without the clutch, "
                      "or how an engine's throttle body works? Vote below",
