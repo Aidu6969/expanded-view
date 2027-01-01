@@ -277,6 +277,12 @@
 
 # ---- PARKED (out of scope: not vehicles, or covered elsewhere). Never build.
 
+- slug: carburetor
+  topic: CARBURETOR
+  status: in_progress
+  note: "Added 2027-01-01 by the scheduled run (queue was empty; teased in the moto-gearbox first comment). Built with the Kokoro voice (ElevenLabs paused); V8 idle, intake rush (level from the airflow model) and plate clunks synthesized in scene.py. Frosty-morning look down into a classic pickup's engine bay (myth 'the engine sucks the fuel in' struck out), lid lifts, dive down the throat -> 1:14.7 by-weight blocks -> flat section of a single-barrel downdraft carb: float bowl with simulated float/needle level, main jet + passage + nozzle, venturi, choke and throttle plates; continuity air particles, Bernoulli pressure graph, ratio readout held at 14.7 and richer under choke. QA ok, 68.8 s, -14.1 LUFS. 46th episode (even): YouTube gets the 56.4 s cut (what+problem dropped), TikTok the full 68.8 s."
+  angle: "\"Everyone says the engine sucks fuel out of a carburetor. But nothing really sucks.\" Vented float bowl: atmospheric pressure pushes fuel into the low-pressure venturi; airflow meters its own fuel; jet sets the ratio; choke richens."
+
 - slug: sewing-machine
   topic: LOCKSTITCH
   status: parked
