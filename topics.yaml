@@ -277,7 +277,7 @@
 
 - slug: intercooler
   topic: INTERCOOLER
-  status: in_progress
+  status: scheduled
   note: "Added 2027-01-01 by the scheduled run (queue was empty; teased in the carburetor first comment). Built with the Kokoro voice (ElevenLabs paused); turbo-4 drive-by, turbo whistle, fin wind rush and knock pings synthesized in scene.py. Head-on hatchback on a blazing midday highway (heat shimmer), x-ray grille shows the core with IN 15 / OUT 13 PSI tags -> dive into the grille -> compressor + boost gauge struck out ('not about pressure') -> squeeze-piston inset heating to 110 C -> 3/4 air-to-air core (7 tubes, fins, end tanks) with charge temperature from an effectiveness model, outside air streaking through the fins and leaving warm, live IN/OUT tags -> PRESSURE x / OXYGEN check -> two equal cylinders with molecule counts from the ideal gas law (+12 %), fuel in proportion, power + knock-risk bars. QA ok, 66.8 s, -14.2 LUFS. 47th episode (odd): full video on both platforms. January's Metricool posts are booked, so scheduled for 2027-02-03 16:00 NY (February: 12 of 20 booked). Topic queue is EMPTY again."
   angle: "\"An intercooler actually costs you boost. So why does it make more power?\" Compression heats the charge; air-to-air core of tubes + fins; outside air takes the heat; engine burns oxygen not pressure: colder = denser = more air mass per cylinder even at lower boost; less knock."
 
