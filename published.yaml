@@ -903,3 +903,23 @@
   uuid: "-6127919615302220984"
   plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=-6127919615302220984
   voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: quickshifter
+  date: 2027-01-02
+  platform: youtube
+  scheduled: "2027-02-04T10:00"
+  title: "How a quickshifter works (it never touches a gear) #motorcycle #bikes #howitworks"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2027-02-04-quickshifter_yt.mp4
+  yt_cut: true
+  metricool_id: 499154421
+  uuid: "4468925433294376476"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=4468925433294376476
+  voice: kokoro am_michael (ElevenLabs paused by owner)
+- slug: quickshifter
+  date: 2027-01-02
+  platform: tiktok
+  scheduled: "2027-02-04T10:00"
+  media: https://raw.githubusercontent.com/Aidu6969/expanded-view/media/2027-02-04-quickshifter.mp4
+  metricool_id: 499154448
+  uuid: "-8796231890050857332"
+  plannerUrl: https://app.metricool.com/planner/calendar?blogId=7744824&openWithPostUuid=-8796231890050857332
+  voice: kokoro am_michael (ElevenLabs paused by owner)
